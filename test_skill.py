@@ -81,7 +81,8 @@ class CheekyRazorSkillTester:
         category = "Platform Compatibility"
         compat = self.skill_data.get("platform-compatibility", {})
 
-        claude_models = ["haiku-5.5", "sonnet-5.5", "opus-5.5", "fable-5.2"]
+        claude_models = ["fable-5.2", "opus-5.5", "sonnet-5.5", "haiku-5.5", "fable-5.1", "fable-5",
+                         "opus-5", "sonnet-5", "opus-4.8", "opus-4.7", "opus-4.6", "haiku-4.5"]
         claude_list = compat.get("claude", [])
         for model in claude_models:
             if model in claude_list:
