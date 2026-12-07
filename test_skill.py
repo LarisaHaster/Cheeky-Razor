@@ -81,7 +81,8 @@ class CheekyRazorSkillTester:
         category = "Platform Compatibility"
         compat = self.skill_data.get("platform-compatibility", {})
 
-        claude_models = ["haiku-4.5", "sonnet-4.5", "opus-4.5", "sonnet-4.6", "opus-4.6"]
+        claude_models = ["fable-5.2", "opus-5.5", "sonnet-5.5", "haiku-5.5", "fable-5.1", "fable-5",
+                         "opus-5", "sonnet-5", "opus-4.8", "opus-4.7", "opus-4.6", "haiku-4.5"]
         claude_list = compat.get("claude", [])
         for model in claude_models:
             if model in claude_list:
@@ -91,7 +92,7 @@ class CheekyRazorSkillTester:
                 self._add_result(f"Claude model: {model}", TestStatus.WARN,
                                  f"Missing {model} in compatibility list", category)
 
-        openai_models = ["gpt-5.5", "gpt-5.4", "o3"]
+        openai_models = ["gpt-6.2-astra", "gpt-6.2-sol", "gpt-6.1-sol", "gpt-6.1-terra", "gpt-6-astra", "gpt-6-sol", "gpt-6-luna"]
         openai_list = compat.get("openai", [])
         for model in openai_models:
             if model in openai_list:
