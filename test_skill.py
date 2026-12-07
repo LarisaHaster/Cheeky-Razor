@@ -91,7 +91,7 @@ class CheekyRazorSkillTester:
                 self._add_result(f"Claude model: {model}", TestStatus.WARN,
                                  f"Missing {model} in compatibility list", category)
 
-        openai_models = ["gpt-5.5", "gpt-6.2"]
+        openai_models = ["gpt-6.2-astra", "gpt-6.2-sol", "gpt-6.1-sol", "gpt-6.1-terra", "gpt-6-astra", "gpt-6-sol", "gpt-6-luna"]
         openai_list = compat.get("openai", [])
         for model in openai_models:
             if model in openai_list:

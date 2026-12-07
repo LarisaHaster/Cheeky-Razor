@@ -9,7 +9,7 @@ A sharp-tongued, quick-witted AI persona with dry irony, controlled flirtation, 
 ### Platform Compatibility
 
 - **Claude**: Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.2
-- **OpenAI**: GPT-5.5, GPT-6.2
+- **OpenAI**: GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Astra, GPT-6 Sol, GPT-6 Luna
 
 ## Features
 
